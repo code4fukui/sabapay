@@ -1,18 +1,34 @@
 # sabapay
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-A Japanese open-source project for a point card system.
+さばペイ
 
-## Demo
-The project provides an [admin interface](https://code4fukui.github.io/sabapay/admin.html) for managing the point card system.
+**Live demo**: https://code4fukui.github.io/sabapay/admin.html/
 
 ## Features
-- Manage point card issuance and transactions
-- Backup and restore secret keys
-- Clear issued cards and transaction history
 
-## Usage
-The project can be used by running the `index.html` and `admin.html` files in a web browser.
+- QR code generation
+
+## Technology Stack
+
+**Browser modules (ES imports):**
+
+- [`QRCode.js`](https://js.sabae.cc/QRCode.js)
+- [`TAI64N.js`](https://code4fukui.github.io/TAI64N-es/TAI64N.js)
+- [`DateTime.js`](https://js.sabae.cc/DateTime.js)
+- [`CBOR.js`](https://js.sabae.cc/CBOR.js)
+- [`Base64URL.js`](https://code4fukui.github.io/Base64URL/Base64URL.js)
+- [`sec.js`](https://code4fukui.github.io/sec.js/sec.js)
+
+
+## Installation & Setup
+
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/sabapay/admin.html/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
